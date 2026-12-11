@@ -26,7 +26,19 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    printf("Integer literal: %d, Size: %zu bytes\n", 10, sizeof(10));
+    printf("Float literal: %f, Size: %zu bytes\n", 3.14f, sizeof(3.14f));
+    printf("Character literal: %c, Size: %zu bytes\n", 'A', sizeof((char)'A'));
+    printf("String literal: %s, Size: %zu bytes\n", "Hello C", sizeof("Hello C"));
+
+    return 0;
+}
 # Output:
+<img width="662" height="342" alt="image" src="https://github.com/user-attachments/assets/ecc864d8-bb66-48ac-b8dd-dd217484d994" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +69,21 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+#include <stdio.h>
+
+#define PI 3.14159
+
+int main() {
+    const int DAYS = 7;
+
+  printf("Value of macro constant PI: %.5f\n", PI);
+  printf("Value of constant variable DAYS: %d\n", DAYS);
+  
+    return 0;
+}
 # Output:
+<img width="632" height="310" alt="image" src="https://github.com/user-attachments/assets/73efcac3-8239-4478-a0d3-8b314dff0dbb" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,7 +107,24 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    int num = 25;
+    float price = 19.99f;
+    double pi = 3.1415926535;
+    char grade = 'A';
+
+  printf("Integer value: %d\n", num);
+  printf("Float value: %.2f\n", price);
+  printf("Double value: %.10lf\n", pi);
+  printf("Character value: %c\n", grade);
+
+    return 0;
+}
 # Output:
+<img width="576" height="247" alt="image" src="https://github.com/user-attachments/assets/509b9933-e6e0-4935-8396-d7da09806b01" />
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -120,7 +163,37 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    // Arithmetic operations
+    printf("\n--- Arithmetic Operations ---\n");
+    printf("Sum (a + b): %d\n", a + b);
+    printf("Difference (a - b): %d\n", a - b);
+    printf("Product (a * b): %d\n", a * b);
+    printf("Quotient (a / b): %d\n", a / b);
+    printf("Remainder (a %% b): %d\n", a % b);
+
+    // Bitwise operations
+    printf("\n--- Bitwise Operations ---\n");
+    printf("AND (a & b): %d\n", a & b);
+    printf("OR (a | b): %d\n", a | b);
+    printf("XOR (a ^ b): %d\n", a ^ b);
+    printf("Left shift (a << b): %d\n", a << b);
+    printf("Right shift (a >> b): %d\n", a >> b);
+    printf("Bitwise NOT of a (~a): %d\n", ~a);
+    printf("Bitwise NOT of b (~b): %d\n", ~b);
+
+    return 0;
+}
 # Output:
+<img width="576" height="602" alt="image" src="https://github.com/user-attachments/assets/edaf7497-8620-4dd0-8230-f48098597e05" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +238,28 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    char ch;
+
+    printf("Enter a character: ");
+    scanf(" %c", &ch);
+
+    printf("Result: %s\n",
+        (ch >= '0' && ch <= '9') ? "Digit" :
+        ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) ?
+            ((ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+              ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U')
+             ? "Vowel" : "Consonant") :
+        "Special Symbol"
+    );
+
+    return 0;
+}
 # Output:
+<img width="577" height="247" alt="image" src="https://github.com/user-attachments/assets/6f81596f-aa96-47b8-9fe2-28f512db0a35" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
